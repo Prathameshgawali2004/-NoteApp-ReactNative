@@ -16,29 +16,29 @@ A simple Notes App built using React Native with Login, Signup, Drawer Navigatio
 
 ## Screenshots
 
-### Login Screen
-![Login Screen](./src/Components/Images/LoginScreen.jpg)
+## Login Screen
+![Login Screen](src/Components/Images/LoginScreen.jpg)
 
-### Login Success
-![Login Success](./src/Components/Images/LoginSuccess.jpg)
+## Login Success
+![Login Success](src/Components/Images/LoginSuccess.jpg)
 
-### Signup Screen
-![Signup Screen](./src/Components/Images/SignUpScreen.jpg)
+## Sign Up Screen
+![Sign Up Screen](src/Components/Images/SignUpScreen.jpg)
 
-### Home Screen
-![Home Screen](./src/Components/Images/HomeScreen.jpg)
+## Home Screen
+![Home Screen](src/Components/Images/HomeScreen.jpg)
 
-### Add Note Screen
-![Add Note Screen](./src/Components/Images/AddNoteScreen.jpg)
+## Add Note Screen
+![Add Note Screen](src/Components/Images/AddNoteScreen.jpg)
 
-### Add Note Success
-![Add Note Success](./src/Components/Images/AddNoteSuccess.jpg)
+## Add Note Success
+![Add Note Success](src/Components/Images/AddNoteSuccess.jpg)
 
-### Profile Screen
-![Profile Screen](./src/Components/Images/ProfileScreen.jpg)
+## Profile Screen
+![Profile Screen](src/Components/Images/ProfileScreen.jpg)
 
-### Drawer Screen
-![Drawer Screen](./src/Components/Images/DrawerScreen.jpg)
+## Drawer Screen
+![Drawer Screen](src/Components/Images/DrawerScreen.jpg)
 
 ## Tech Stack
 
